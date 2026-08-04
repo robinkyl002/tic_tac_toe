@@ -19,7 +19,7 @@ func main() {
 
 func homeHandler(w http.ResponseWriter, r *http.Request) {
 	files := []string{
-		"./internal/templates/home.html",
+		"./internal/templates/home.tmpl",
 	}
 	homeTemplate, err := template.ParseFiles(files...)
 	if err != nil {
